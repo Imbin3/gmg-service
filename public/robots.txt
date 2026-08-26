@@ -1,0 +1,8 @@
+# Robots.txt for GMG Service (https://gmgservice.uz)
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*?*
+
+# Sitemap Location
+Sitemap: https://gmgservice.uz/sitemap.xml
