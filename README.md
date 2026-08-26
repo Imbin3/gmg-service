@@ -2,179 +2,179 @@
 
 # [ GMG SERVICE ]
 
-### /// KOMPYUTER VA ORGTEKNIKA SERVIS MARKAZI ///
+### /// РЕМОНТ КОМПЬЮТЕРОВ И ОРГТЕХНИКИ ///
 
-**Toshkent • Chip-Level Tamir • BGA Rebolling • 12 Oy Kafolat**
+**Ташкент • Чип-уровневый ремонт • BGA-пайка • Гарантия 12 месяцев**
 
 [![Vite](https://img.shields.io/badge/VITE-8-646CFF?logo=vite&logoColor=white)](https://vite.dev)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Deploy](https://img.shields.io/badge/DEPLOY-VERCEL-000000?logo=vercel&logoColor=white)](https://vercel.com)
 
-**[LIVE SITE → gmgservice.vercel.app](https://gmg-service.vercel.app)**
+**[ПЕРЕЙТИ НА САЙТ → gmgservice.vercel.app](https://gmg-service.vercel.app)**
 
 </div>
 
 ---
 
-## /// CHIROYLI BRUTALIST SAYT
+## /// БРУТАЛИСТСКИЙ САЙТ ДЛЯ СЕРВИСА
 
-**GMG Service** — Toshkentdagi professional kompyuter va ofis texnikasi ta'mirlash markazi uchun single-page marketing sayti. Backend yo'q — barcha formalar Telegram orqali client-side yuboriladi.
+**GMG Service** — сайт-одностраничник для сервисного центра по ремонту компьютеров и офисной техники в Ташкенте. Без бэкенда — все формы отправляют сообщения в Telegram через клиентский API.
 
-### Nimasi bor:
+### Что внутри:
 
-- **BIA-LINGUAL / TRI-LINGUAL** — `uz` • `ru` • `en` til almashuv
-- **BRUTALIST DIZAYN** — industrial estetika, acid yellow (#ccff00) accent
-- **TELEGRAM INTEGRATION** — 4 ta formadan xabarlar to'g'ridan-to'g'ri Telegram botiga
-- **SEO OPTIMIZED** — JSON-LD, Open Graph, hreflang, sitemap, robots.txt
-- **SECURITY** — rate limiting, honeypot, phone validation, HTML escaping
-- **RESPONSIVE** — mobile drawer menu, adaptive grids, 320px+ support
-- **ANIMATIONS** — GSAP hero entrance, scroll reveals
-- **ZERO BACKEND** — statik sayt, Vercel deploy
+- **ТРИ ЯЗЫКА** — `uz` • `ru` • `en` с автопереключением
+- **БРУТАЛИСТСКИЙ ДИЗАЙН** — индустриальная эстетика, acid yellow (#ccff00) акцент
+- **ИНТЕГРАЦИЯ С TELEGRAM** — 4 формы, сообщения прямиком в Telegram-бот
+- **SEO** — JSON-LD, Open Graph, hreflang, sitemap, robots.txt
+- **БЕЗОПАСНОСТЬ** — rate limiting, honeypot, валидация телефона, HTML-escaping
+- **АДАПТИВНОСТЬ** — мобильное меню-выдвижка, адаптивные сетки, поддержка от 320px
+- **АНИМАЦИИ** — GSAP для входа hero-секции и scroll-reveal
+- **НИКАКОГО БЭКЕНДА** — статический сайт, деплой на Vercel
 
 ---
 
-## /// TEXNIKIY STACK
+## /// ТЕХСТЕК
 
 ```
 ┌─────────────────────────────────────────┐
-│  FRAMEWORK      React 19 + TypeScript   │
-│  BUNDLER        Vite 8                  │
-│  COMPILER       React Compiler (Babel)  │
-│  STYLING        CSS Variables + Inline  │
-│  i18n           react-i18next           │
-│  ICONS          Lucide React            │
-│  ANIMATION      GSAP 3                  │
-│  DEPLOY         Vercel                  │
-│  LANGUAGE       uz / ru / en            │
+│  ФРЕЙМВОРК     React 19 + TypeScript    │
+│  БАНДЛЕР       Vite 8                   │
+│  КОМПИЛЯТОР    React Compiler (Babel)   │
+│  СТИЛИ         CSS-переменные + Inline   │
+│  i18n          react-i18next            │
+│  ИКОНКИ        Lucide React             │
+│  АНИМАЦИИ      GSAP 3                   │
+│  ДЕПЛОЙ        Vercel                   │
+│  ЯЗЫКИ         uz / ru / en             │
 └─────────────────────────────────────────┘
 ```
 
 ---
 
-## /// LOYIHA TUZILISHI
+## /// СТРУКТУРА ПРОЕКТА
 
 ```
 src/
-├── main.tsx                    # Entry point
-├── App.tsx                     # Root component, state management
-├── i18n.ts                     # Translations (uz/ru/en inline)
-├── index.css                   # Global styles, CSS variables, responsive
+├── main.tsx                    # Точка входа
+├── App.tsx                     # Корневой компонент, управление состоянием
+├── i18n.ts                     # Переводы (uz/ru/en, инлайн)
+├── index.css                   # Глобальные стили, CSS-переменные, адаптив
 ├── components/
-│   ├── Header.tsx              # Sticky header, mobile drawer, lang switcher
-│   ├── HeroSection.tsx         # Hero with booking form
-│   ├── AdvantagesStrip.tsx     # 4-column advantages bar
-│   ├── PortfolioSection.tsx    # Portfolio gallery with filters
-│   ├── PricesSection.tsx       # Price list + accordion
-│   ├── ReviewsSection.tsx      # Reviews + add review form
-│   ├── AboutSection.tsx        # About section
-│   ├── LeadFormSection.tsx     # Contact/lead form
-│   ├── Footer.tsx              # Footer with nav, contacts, socials
-│   ├── Modals.tsx              # Toast, BookingModal, PortfolioModal
-│   ├── BrutalCalendarModal.tsx # Calendar date picker
-│   └── CustomSelectModal.tsx   # Custom select/dropdown
+│   ├── Header.tsx              # Стики-хедер, мобильное меню, переключатель языков
+│   ├── HeroSection.tsx         # Hero с формой записи
+│   ├── AdvantagesStrip.tsx     # Полоса преимуществ (4 колонки)
+│   ├── PortfolioSection.tsx    # Галерея работ с фильтрами
+│   ├── PricesSection.tsx       # Прайс-лист + аккордеон
+│   ├── ReviewsSection.tsx      # Отзывы + форма добавления отзыва
+│   ├── AboutSection.tsx        # Секция «О нас»
+│   ├── LeadFormSection.tsx     # Контактная форма
+│   ├── Footer.tsx              # Подвал: навигация, контакты, соцсети
+│   ├── Modals.tsx              # Toast, модалка записи, модалка портфолио
+│   ├── BrutalCalendarModal.tsx # Календарь-пикер дат
+│   └── CustomSelectModal.tsx   # Кастомный селект/дропдаун
 ├── data/
-│   └── mockData.ts             # All content, prices, portfolio items
+│   └── mockData.ts             # Весь контент, цены, работы портфолио
 └── utils/
     ├── telegram.ts             # sendTelegramMessage(), buildMessage(), escapeHtml()
-    └── security.ts             # Rate limiting, phone validation, honeypot
+    └── security.ts             # Rate limiting, валидация телефона, honeypot
 ```
 
 ---
 
-## /// SETUP
+## /// ЗАПУСК
 
 ```bash
-# Clone
+# Клонируем
 git clone https://github.com/Imbin3/gmg-service.git
 cd gmg-service
 
-# Install
+# Устанавливаем зависимости
 npm install
 
-# Environment — create .env
-VITE_TELEGRAM_BOT_TOKEN=your_token
-VITE_TELEGRAM_CHAT_ID=your_chat_id
+# Создаём .env с ключами Telegram
+VITE_TELEGRAM_BOT_TOKEN=ваш_токен
+VITE_TELEGRAM_CHAT_ID=ваш_chat_id
 
-# Dev
+# Разработка
 npm run dev
 
-# Build (typecheck + build)
+# Сборка (typecheck + build)
 npm run build
 
-# Preview
+# Превью продакшена
 npm run preview
 
-# Deploy
+# Деплой
 vercel --prod --yes
 ```
 
 ---
 
-## /// COMANDalar
+## /// КОМАНДЫ
 
-| Command           | Description                        |
-| ----------------- | ---------------------------------- |
-| `npm run dev`     | Vite dev server                    |
-| `npm run build`   | `tsc -b && vite build`            |
-| `npm run lint`    | ESLint                              |
-| `npm run preview` | Preview production build           |
-| `vercel --prod --yes` | Deploy to Vercel production    |
+| Команда             | Описание                           |
+| ------------------- | ---------------------------------- |
+| `npm run dev`       | Сервер разработки Vite             |
+| `npm run build`     | `tsc -b && vite build`            |
+| `npm run lint`      | ESLint                              |
+| `npm run preview`   | Превью продакшена                  |
+| `vercel --prod --yes` | Деплой на Vercel production      |
 
 ---
 
-## /// XUSUSIYATLAR
+## /// ФУНКЦИОНАЛ
 
-### Formalar (4 ta)
-Barchasi Telegramga yuboriladi:
-- **Hero form** — tezkor yozilish
-- **Booking modal** — xizmat buyurtma qilish
-- **Lead form** — aloqa ma'lumotlari
-- **Review form** — sharh qoldirish
+### Формы (4 штуки)
+Все отправляют сообщения в Telegram:
+- **Hero-форма** — быстрая запись
+- **Модалка записи** — заказ услуги
+- **Lead-форма** — контактные данные
+- **Форма отзыва** — оставить отзыв
 
-Har bir formada:
-- Honeypot (botlarga qarshi)
-- Phone validation (`+998 XX XXX-XX-XX`)
-- Rate limiting (30 soniya cooldown)
-- HTML escaping (XSS himoya)
+Каждая форма включает:
+- Honeypot (защита от ботов)
+- Валидация телефона (`+998 XX XXX-XX-XX`)
+- Rate limiting (кулдаун 30 секунд)
+- HTML-escaping (защита от XSS)
 
-### Til tizimi
-- Default: `uz`
-- Qo'llab-quvvatlanadi: `ru`, `en`
-- Avtomatik aniqlash (browser language)
-- Har bir kalit `t()` orqali — `useTranslation()`
+### Система языков
+- По умолчанию: `uz`
+- Поддерживаемые: `ru`, `en`
+- Автоопределение по языку браузера
+- Все тексты через `t()` — `useTranslation()`
 
-### Dizayn tizimi
-CSS variables orqali — `src/index.css` `:root`:
-- `--bg-accent: #ccff00` (acid yellow)
+### Дизайн-система
+CSS-переменные — `src/index.css` `:root`:
+- `--bg-accent: #ccff00` (кислотный жёлтый)
 - `--bg-dark: #0f0f11`
 - `--bg-danger: #ff3300`
 - `--border-thick: 3px solid #0f0f11`
 - `--shadow-hard: 5px 5px 0px #0f0f11`
 
-Brutalist CSS klasslari: `.brutal-card`, `.brutal-btn`, `.brutal-badge`, `.brutal-input`
+Бруталистские CSS-классы: `.brutal-card`, `.brutal-btn`, `.brutal-badge`, `.brutal-input`
 
 ---
 
-## /// DEPLOY
+## /// ДЕПЛОЙ
 
-Vercel avtomatik aniqlaydi:
+Vercel определяет автоматически:
 - `vercel.json`: `buildCommand: npm run build`, `outputDirectory: dist`
 
-**Diqqat:** `pnpm-lock.yaml` bo'lmasligi kerak — Vercel default pnpm ishlatadi va npm dep'larni buzadi.
+**Важно:** `pnpm-lock.yaml` не должен существовать — Vercel по умолчанию использует pnpm и ломает npm-зависимости.
 
 ---
 
-## /// LITSENZIYA
+## /// ЛИЦЕНЗИЯ
 
-Private — GMG Service uchun maxsus yaratilgan.
+Закрытый проект — разработан специально для GMG Service.
 
 ---
 
 <div align="center">
 
-**/// GMG SERVICE — TOSHKENT BO'YICHA PROFESSIONAL SERVIS MARKAZI ///**
+**/// GMG SERVICE — ПРОФЕССИОНАЛЬНЫЙ СЕРВИСНЫЙ ЦЕНТР В ТАШКЕНТЕ ///**
 
-`[01] XIZMATLAR` ` [02] PORTFOLIO` ` [03] NARXLAR` ` [04] SHARHLAR` ` [05] BIZ HAQIMIZDA`
+`[01] УСЛУГИ` ` [02] ПОРТФОЛИО` ` [03] ЦЕНЫ` ` [04] ОТЗЫВЫ` ` [05] О НАС`
 
 </div>
